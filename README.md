@@ -77,7 +77,7 @@ OOPArts appear in the game.
 
 ## Installing
 
-You need the ROM **Maten Densetsu - Senritsu no Ooparts (Japan)**, with no copier header:
+You need the No-Intro ROM **Maten Densetsu - Senritsu no Ooparts (Japan)**, with no copier header:
 
 | | |
 |---|---|
